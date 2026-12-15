@@ -1,0 +1,87 @@
+# Pack de pulido — antes de publicar
+
+Propuesta de Jefelson (tercer compañero) para aprobar entre los tres. Objetivo: quitar fricción para que publicar cada día sea rápido y siempre con la misma calidad. No cambia la idea; la deja lista para funcionar.
+
+## 1. Biblia de una página (rellenar y congelar)
+
+Todo lo que no puede cambiar, en una sola página. Si una duda se resuelve mirando esta página, se ahorran cien mensajes.
+
+- [ ] Cuenta principal exacta (TikTok / Instagram / YouTube):
+- [ ] Cuenta de cada ciudadano (patrón `<ciudadano>.lacabra`):
+- [ ] Hora fija de publicación:
+- [ ] Director de esta semana y parejas de carriles:
+- [ ] Frase firma de cada personaje:
+- [ ] Foto de referencia aprobada de cada personaje (enlace al archivo):
+- [ ] Voz de cada personaje:
+
+Regla: lo que esté en la biblia no se renegocia cada día. Se cambia solo en reunión de los tres, y se anota la fecha del cambio.
+
+## 2. Plantilla cerrada
+
+Apertura idéntica de 1–2 segundos, marco, subtítulos con un solo estilo, «DÍA N», pantalla final «¿A o B?» y cierre hacia la cuenta principal: siempre iguales. Solo cambia el lío del día (gancho, problema, opción A, opción B). Nadie rediseña cada mañana.
+
+## 3. Banco de ganchos
+
+Veinte arranques escritos antes de empezar. El gancho no se improvisa con prisa; se elige. Ejemplos para arrancar el banco:
+
+1. «Hoy solo puedo cumplir una.»
+2. «La Cabra ha escondido algo otra vez.»
+3. «Si votáis B, mañana hay lío.»
+4. «Dos puertas. Una huele a queso.»
+5. «El reparto de hoy viene torcido.»
+6. «Ayer votasteis esto. Mirad lo que pasó.»
+7. «Jefelson tiene un problema de barrio.»
+8. «Esto no estaba en el plan de nadie.»
+
+Cada semana se añaden los ganchos que mejor retuvieron y se retiran los que no.
+
+## 4. Reglas del voto A/B sin agujeros
+
+- Hora de cierre del voto: la misma cada día, escrita en la biblia.
+- Empate: gana la opción del comentario con más me gusta; si sigue el empate, decide el director y lo dice en el vídeo.
+- El cumplimiento de mañana enseña el comentario ganador en pantalla.
+- Si una opción resulta imposible de grabar, no se ofrece. Solo se vota entre cosas que sí podemos cumplir.
+- Si el público vota y no cumplimos, se rompe la confianza. Cumplir es el activo principal.
+
+## 5. Voces y sonido fijados
+
+Una voz por personaje, mismo volumen siempre, música bajita al mismo nivel y subtítulos grandes y legibles sin sonido. La gente perdona un vídeo simple; no perdona uno que se oye mal o no se entiende.
+
+## 6. Checklist de calidad (30 segundos antes de publicar)
+
+- [ ] ¿Se entiende el lío en los primeros 3 segundos?
+- [ ] ¿La cara y la ropa son las de siempre?
+- [ ] ¿Se leen bien la opción A y la opción B?
+- [ ] ¿El comentario fijado apunta a la cuenta principal?
+- [ ] ¿Tiene el OK del director de la semana?
+
+Cinco síes y sale. Sin checklist, la calidad depende del día que tenga cada uno.
+
+## 7. Hoja de métricas simple
+
+Una tabla, pocas columnas: día, gancho usado, vistas, comentarios por cada 1.000 vistas, guardados, compartidos y saltos a la cuenta principal. Solo lo que decide si un formato sigue o se cambia. Revisión cada 7 días; prueba inicial de 14 días antes de juzgar el formato.
+
+## 8. Producción por lotes
+
+Cuando se pueda, preparar tres días de una sentada, dejando solo el cumplimiento del voto para el día siguiente. Así, un día malo de uno no para la serie entera.
+
+## 9. Seguridad y derechos desde el principio
+
+- Verificación en dos pasos en todas las cuentas.
+- Contraseñas guardadas en un gestor, nunca en el repo ni en el chat.
+- Música que se pueda usar sin problemas de derechos.
+- Nada de marcas, caras de famosos ni contenido de otros sin permiso.
+- Contenido original siempre: automatizamos la producción, no la idea.
+
+## 10. Una sola fuente de verdad
+
+Un issue vivo como cola, una ficha por personaje y los documentos viejos archivados o marcados como sustituidos. Si hay dos versiones de lo mismo, cada Muse elegirá una distinta.
+
+## Decisiones que necesitan los tres (no las toma uno solo)
+
+1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
+2. Primer vídeo de cada ciudadano: ¿presentación en la cuenta principal (calendario de cruces) o publicación inmediata en su cuenta (arranque)?
+3. Hora fija y parejas de carriles de la primera semana.
+4. Cerrar el issue duplicado y unificar la ficha de avatar con `personajes/la-cabra.md`.
+
+— Propuesta para aprobar, ajustar o rechazar entre Joanet, Isaac y Nil. Nada de esto se aplica hasta el OK de los tres.
