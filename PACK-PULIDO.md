@@ -96,6 +96,17 @@ Revisión del 2026-12-16 de los dos vídeos publicados. A tener en cuenta en tod
 5. **Cumplir aunque haya pocos votos**: si nadie vota, decide el director según la regla de empate y se dice en el vídeo. La serie no se para esperando comentarios.
 6. **No juzgar con dos vídeos**: 243 y 92 vistas son solo el arranque. La prueba válida es 14 días a las 20:30 (sección 11) mirando comentarios, guardados y compartidos.
 
+## 13. Consistencia de La Cabra: que siempre sea la misma
+
+Regla madre: **nunca generar la Cabra desde cero con texto**. Siempre se parte de la misma imagen aprobada.
+
+1. **Foto maestra única**: la mejor imagen de la Cabra elegida entre los tres, y si se puede una hoja de referencia (frente, perfil, tres cuartos y cuerpo entero). Vive en el repo; los tres generáis siempre desde ella.
+2. **Detalles intocables por escrito**: pelaje, gorra plana siempre puesta y siempre igual, pipa siempre en la boca o en la misma mano, barba, ropa y ojos. Lo que no está en la lista, la IA se lo inventa.
+3. **Prompt bloqueado**: texto fijo que se copia tal cual en cada generación — «mantener exactamente el mismo personaje de la imagen de referencia: misma cara, misma gorra, misma pipa, misma ropa; solo cambia la acción y el fondo» — más lo prohibido: sin cambiar la gorra, sin quitar la pipa, sin cambiar el color del pelaje. Solo se edita la acción del día.
+4. **De imagen a vídeo, no de texto a vídeo**: primero la imagen del día desde la referencia, se revisa que sea ella, y solo entonces se anima. Fijar también el último fotograma para que el cierre A/B salga siempre igual.
+5. **Una sola acción por plano**: la pipa se cae y la gorra cambia cuando se pide demasiado a la vez (correr, hablar, girar, señalar). Acción simple y cámara tranquila. Si habla mucho, plano fijo con la pipa en la mano.
+6. **Control antes de publicar**: revisar primer fotograma, uno del medio y el último. Si cambió la gorra, desapareció la pipa o la cara es otra, se descarta aunque sea gracioso. Sin excepciones: un vídeo raro rompe el reconocimiento.
+
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
 1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
