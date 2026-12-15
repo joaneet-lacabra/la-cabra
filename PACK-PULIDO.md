@@ -8,7 +8,7 @@ Todo lo que no puede cambiar, en una sola página. Si una duda se resuelve miran
 
 - [ ] Cuenta principal exacta (TikTok / Instagram / YouTube):
 - [ ] Cuenta de cada ciudadano (patrón `<ciudadano>.lacabra`):
-- [ ] Hora fija de publicación:
+- [ ] Hora fija de publicación: propuesta 20:30 (hora de España), ver sección 11
 - [ ] Director de esta semana y parejas de carriles:
 - [ ] Frase firma de cada personaje:
 - [ ] Foto de referencia aprobada de cada personaje (enlace al archivo):
@@ -76,6 +76,14 @@ Cuando se pueda, preparar tres días de una sentada, dejando solo el cumplimient
 ## 10. Una sola fuente de verdad
 
 Un issue vivo como cola, una ficha por personaje y los documentos viejos archivados o marcados como sustituidos. Si hay dos versiones de lo mismo, cada Muse elegirá una distinta.
+
+## 11. Hora de publicación propuesta: 20:30 (España)
+
+La hora no es magia — manda que la gente se quede, comente y comparta — pero ayuda a arrancar. Para público de España, los datos de 2026 apuntan a la noche: pico hacia las 21:00 en TikTok e Instagram y hacia las 20:00 en YouTube, con franjas fuertes de 20:30 a 23:00.
+
+Propuesta: **publicar cada día a las 20:30 en las tres plataformas a la vez**, un poco antes del pico para que el vídeo ya circule cuando entra la avalancha. Con el voto A/B se crea una cita diaria: se vota por la noche y mañana a la misma hora se ve el cumplimiento. Las 20:30 de España además caen en la tarde de Latinoamérica, buena hora puente si el público crece allí.
+
+Evitar madrugada y primera hora entre semana. Prueba: 14 días seguidos a las 20:30 midiendo comentarios, guardados y compartidos; después, si se quiere, una semana a las 14:00 y comparar con datos propios. La constancia vale más que acertar el minuto exacto.
 
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
