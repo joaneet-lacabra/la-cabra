@@ -107,6 +107,18 @@ Regla madre: **nunca generar la Cabra desde cero con texto**. Siempre se parte d
 5. **Una sola acción por plano**: la pipa se cae y la gorra cambia cuando se pide demasiado a la vez (correr, hablar, girar, señalar). Acción simple y cámara tranquila. Si habla mucho, plano fijo con la pipa en la mano.
 6. **Control antes de publicar**: revisar primer fotograma, uno del medio y el último. Si cambió la gorra, desapareció la pipa o la cara es otra, se descarta aunque sea gracioso. Sin excepciones: un vídeo raro rompe el reconocimiento.
 
+## 14. Lecciones de una serie que ya funciona (@nacho.glowup)
+
+Referencia revisada el 2026-12-16: serie diaria con voto en comentarios, 449 mil seguidores y vídeos de millones de vistas. No copiamos su estética ni su historia; copiamos la mecánica.
+
+1. **Meta con fecha y cuenta atrás**: su serie tiene 30 días para lograr algo concreto, y cada vídeo descuenta un día. Propuesta para La Cabra: una meta de 30 días (por ejemplo, inaugurar su casa o abrir su tienda en el pueblo) y que la mudanza turquesa/tobogán sea el Día 2 de esa cuenta atrás, no un vídeo suelto.
+2. **El voto se cumple y se dice**: cada episodio empieza enseñando que se cumplió lo votado («Votasteis…»). Es el motor de sus miles de comentarios. Enseñar el comentario ganador en pantalla.
+3. **Marcadores visibles**: días que faltan y un medidor que sube o baja según los votos (por ejemplo, «confianza del pueblo» en porcentaje), siempre en el mismo sitio con la plantilla fija.
+4. **Secundarios con nombre y conflicto**: rival, interés, vecinos. Jefelson puede ser el primer vecino; después, los ciudadanos de cada uno. Sin secundarios no hay líos, solo decisiones.
+5. **Portada que vende el episodio**: titular corto en mayúsculas con el conflicto o la pregunta del día, no solo imagen bonita.
+6. **Numeración sagrada**: Día N sin repetir ni saltar. Su despegue llegó hacia los días 8-14, no el primer día: no juzgar la serie con dos vídeos.
+7. **Final de temporada**: el día 30 se cierra la meta y se abre la siguiente misión. La serie no muere, cambia de objetivo.
+
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
 1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
