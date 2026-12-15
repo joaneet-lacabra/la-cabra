@@ -85,6 +85,17 @@ Propuesta: **publicar cada día a las 20:30 en las tres plataformas a la vez**, 
 
 Evitar madrugada y primera hora entre semana. Prueba: 14 días seguidos a las 20:30 midiendo comentarios, guardados y compartidos; después, si se quiere, una semana a las 14:00 y comparar con datos propios. La constancia vale más que acertar el minuto exacto.
 
+## 12. Lecciones de los dos primeros vídeos (cuenta @eldiariodelacabra)
+
+Revisión del 2026-12-16 de los dos vídeos publicados. A tener en cuenta en todos los próximos:
+
+1. **Numeración clara**: los dos primeros se titulan «Día 1». No borrar nada; el siguiente es «Día 2» cumpliendo la mudanza, y desde ahí un número por día, sin repetir.
+2. **Una sola Cabra**: la de los vídeos publicados es negra con gorra plana y pipa; la referencia del repo es blanca/marrón con gorrito rasta, chándal verde y purito. Elegir una entre los tres y usarla siempre. Si gana la negra de TikTok, actualizar la referencia del repo; si gana la del repo, los próximos vídeos salen con esa. Lo que no puede haber es dos Cabras.
+3. **Voto dentro del vídeo, no solo en la descripción**: pantalla final grande «¿A o B?» y comentario propio fijado repitiendo las dos opciones. La pregunta abierta («¿qué queréis ver?») no genera votos; el A/B cerrado sí. Objetivo inmediato: pasar de 0 comentarios a votos reales.
+4. **Pantalla completa 9:16**: sin bandas negras. En la revisión web la imagen ocupaba solo la franja superior; comprobar en la app y corregir el formato antes de publicar el siguiente.
+5. **Cumplir aunque haya pocos votos**: si nadie vota, decide el director según la regla de empate y se dice en el vídeo. La serie no se para esperando comentarios.
+6. **No juzgar con dos vídeos**: 243 y 92 vistas son solo el arranque. La prueba válida es 14 días a las 20:30 (sección 11) mirando comentarios, guardados y compartidos.
+
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
 1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
