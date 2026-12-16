@@ -129,6 +129,18 @@ Probado en vídeo con Jefelson de modelo antes de proponerlo. Duración objetivo
 4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: Doña Rosa voz de abuela cálida, Bruno voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
 5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia la gorra o desaparece la pipa.
 
+## 16. Banco de temas universales y cadena de la temporada
+
+Investigado el 2026-12-16 para público hispanohablante de todas las edades. Doce temas que funcionan en general: 1 comida, 2 familia y abuela, 3 dinero y salir adelante, 4 mascotas y animales, 5 amor y amistad, 6 hogar y vivienda, 7 transformación personal, 8 humor de barrio y vida cotidiana, 9 fútbol y deporte, 10 miedo y misterio suave, 11 escuela, exámenes y trabajo, 12 música y baile.
+
+No usarlos sueltos. Para el repartidor ligan en una cadena: **dinero → comida → familia → barrio → puesto**, con un rival fijo que intenta romperla. Frase que lo une: un repartidor pobre quiere abrir su puesto en 30 días, pero cada día el pueblo le pone entre el dinero y el corazón, y el rival espera que falle.
+
+Uso al crear historias:
+- Cada episodio toca un eslabón principal y mueve el marcador de confianza o el avance hacia el puesto.
+- Especiales una o dos veces en 14 días: el animal de la ciudad (cruce), misterio del local, fútbol de barrio contra el rival sin escudos ni marcas, transformación del puesto o de la ropa (nunca cortar las rastas: el peinado es identidad).
+- Amor suave solo cuando la gente ya quiere al personaje. Escuela, gym y retos de moda no encajan ahora con un repartidor adulto.
+- Bloques de la prueba de 14 días: días 1-4 dinero y comida; 5-7 familia y barrio con el local apareciendo; día 8 especial animal/cruce; 9-11 rivalidad y misterio; día 12 fútbol contra el rival; 13-14 transformación del puesto y gran voto que abre hacia el día 30.
+
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
 1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
