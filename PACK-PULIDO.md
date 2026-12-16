@@ -130,6 +130,7 @@ Probado en vídeo con un personaje de modelo antes de proponerlo. Duración obje
 3. **Entorno vivo y detalles pequeños**: mercado con vapor y luces, lluvia en charcos, cartera casi vacía, manos dudando. Sin letras grandes en medio, solo subtítulos pequeños.
 4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: la abuela voz cálida, el rival voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
 5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia el peinado o desaparece el objeto firma.
+6. **Sin patrones de marca y con escala constante**: la ropa y los accesorios van lisos o con patrones genéricos, nunca asociables a una marca (sin monogramas ni logos parecidos). El personaje mantiene siempre la misma altura y proporciones respecto a puertas, muebles y objetos: si en un plano se ve claramente más pequeño o más grande que en el anterior, se descarta. El outfit principal no varía entre planos: misma tela, mismo corte y mismos botones.
 
 ## 16. Banco de temas universales y cadena de la temporada
 
