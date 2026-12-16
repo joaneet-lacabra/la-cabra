@@ -119,6 +119,16 @@ Referencia revisada el 2026-12-16: serie diaria con voto en comentarios, 449 mil
 6. **Numeración sagrada**: Día N sin repetir ni saltar. Su despegue llegó hacia los días 8-14, no el primer día: no juzgar la serie con dos vídeos.
 7. **Final de temporada**: el día 30 se cierra la meta y se abre la siguiente misión. La serie no muere, cambia de objetivo.
 
+## 15. Estándar de episodio probado con Jefelson (2026-12-16)
+
+Probado en vídeo con Jefelson de modelo antes de proponerlo. Duración objetivo: **30 segundos** (rango 25-40; especial semanal 45-60 y final de temporada algo más). Reparto: gancho con problema 0-3 s, cumplir el voto de ayer 3-8 s, historia 8-24 s casi sin letras, marcador y voto A/B 24-30 s.
+
+1. **Votos variados con consecuencia**: no siempre puertas o sorpresas. También coche o moto, corte de pelo, comida, dinero o pueblo. Cada opción debe mover el marcador o la meta, y mañana se ve el resultado.
+2. **Música según la situación**: tensa si hay prisa o está donde no debe, de miedo si la escena da miedo, emotiva si hay dilema, alegre si gana. La música cuenta la emoción antes que las palabras.
+3. **Entorno vivo y detalles pequeños**: mercado con vapor y luces, lluvia en charcos, cartera casi vacía, manos dudando. Sin letras grandes en medio, solo subtítulos pequeños.
+4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: Doña Rosa voz de abuela cálida, Bruno voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
+5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia la gorra o desaparece la pipa.
+
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
 1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
