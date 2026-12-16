@@ -1,6 +1,8 @@
 # Pack de pulido — antes de publicar
 
-Propuesta de Jefelson (tercer compañero) para aprobar entre los tres. Objetivo: quitar fricción para que publicar cada día sea rápido y siempre con la misma calidad. No cambia la idea; la deja lista para funcionar.
+Propuesta para aprobar entre los tres. Objetivo: quitar fricción para que publicar cada día sea rápido y siempre con la misma calidad. No cambia la idea; la deja lista para funcionar.
+
+> **Guía general**: este pack sirve para crear casi cualquier serie corta adictiva en TikTok, Instagram Reels o YouTube Shorts, no solo para este proyecto. Los ejemplos con personajes concretos son eso, ejemplos; la pauta (meta con cuenta atrás, voto con consecuencia, marcadores, secundarios con voz propia, temas universales) se aplica a cualquier serie cambiando nombres y escenario.
 
 ## 1. Biblia de una página (rellenar y congelar)
 
@@ -111,22 +113,22 @@ Regla madre: **nunca generar la Cabra desde cero con texto**. Siempre se parte d
 
 Referencia revisada el 2026-12-16: serie diaria con voto en comentarios, 449 mil seguidores y vídeos de millones de vistas. No copiamos su estética ni su historia; copiamos la mecánica.
 
-1. **Meta con fecha y cuenta atrás**: su serie tiene 30 días para lograr algo concreto, y cada vídeo descuenta un día. Propuesta para La Cabra: una meta de 30 días (por ejemplo, inaugurar su casa o abrir su tienda en el pueblo) y que la mudanza turquesa/tobogán sea el Día 2 de esa cuenta atrás, no un vídeo suelto.
+1. **Meta con fecha y cuenta atrás**: su serie tiene 30 días para lograr algo concreto, y cada vídeo descuenta un día. Propuesta general: una meta de 30 días (por ejemplo, inaugurar una casa o abrir una tienda en el pueblo) y que el primer dilema sea el Día 2 de esa cuenta atrás, no un vídeo suelto.
 2. **El voto se cumple y se dice**: cada episodio empieza enseñando que se cumplió lo votado («Votasteis…»). Es el motor de sus miles de comentarios. Enseñar el comentario ganador en pantalla.
 3. **Marcadores visibles**: días que faltan y un medidor que sube o baja según los votos (por ejemplo, «confianza del pueblo» en porcentaje), siempre en el mismo sitio con la plantilla fija.
-4. **Secundarios con nombre y conflicto**: rival, interés, vecinos. Jefelson puede ser el primer vecino; después, los ciudadanos de cada uno. Sin secundarios no hay líos, solo decisiones.
+4. **Secundarios con nombre y conflicto**: rival, interés, vecinos. Un primer vecino fijo y después el resto del reparto. Sin secundarios no hay líos, solo decisiones.
 5. **Portada que vende el episodio**: titular corto en mayúsculas con el conflicto o la pregunta del día, no solo imagen bonita.
 6. **Numeración sagrada**: Día N sin repetir ni saltar. Su despegue llegó hacia los días 8-14, no el primer día: no juzgar la serie con dos vídeos.
 7. **Final de temporada**: el día 30 se cierra la meta y se abre la siguiente misión. La serie no muere, cambia de objetivo.
 
-## 15. Estándar de episodio probado con Jefelson (2026-12-16)
+## 15. Estándar de episodio probado en vídeo (2026-12-16)
 
-Probado en vídeo con Jefelson de modelo antes de proponerlo. Duración objetivo: **30 segundos** (rango 25-40; especial semanal 45-60 y final de temporada algo más). Reparto: gancho con problema 0-3 s, cumplir el voto de ayer 3-8 s, historia 8-24 s casi sin letras, marcador y voto A/B 24-30 s.
+Probado en vídeo con un personaje de modelo antes de proponerlo. Duración objetivo: **30 segundos** (rango 25-40; especial semanal 45-60 y final de temporada algo más). Reparto: gancho con problema 0-3 s, cumplir el voto de ayer 3-8 s, historia 8-24 s casi sin letras, marcador y voto A/B 24-30 s.
 
 1. **Votos variados con consecuencia**: no siempre puertas o sorpresas. También coche o moto, corte de pelo, comida, dinero o pueblo. Cada opción debe mover el marcador o la meta, y mañana se ve el resultado.
 2. **Música según la situación**: tensa si hay prisa o está donde no debe, de miedo si la escena da miedo, emotiva si hay dilema, alegre si gana. La música cuenta la emoción antes que las palabras.
 3. **Entorno vivo y detalles pequeños**: mercado con vapor y luces, lluvia en charcos, cartera casi vacía, manos dudando. Sin letras grandes en medio, solo subtítulos pequeños.
-4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: Doña Rosa voz de abuela cálida, Bruno voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
+4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: la abuela voz cálida, el rival voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
 5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia la gorra o desaparece la pipa.
 
 ## 16. Banco de temas universales y cadena de la temporada
