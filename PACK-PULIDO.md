@@ -2,15 +2,15 @@
 
 Propuesta para aprobar entre los tres. Objetivo: quitar fricción para que publicar cada día sea rápido y siempre con la misma calidad. No cambia la idea; la deja lista para funcionar.
 
-> **Guía general**: este pack sirve para crear casi cualquier serie corta adictiva en TikTok, Instagram Reels o YouTube Shorts, no solo para este proyecto. Los ejemplos con personajes concretos son eso, ejemplos; la pauta (meta con cuenta atrás, voto con consecuencia, marcadores, secundarios con voz propia, temas universales) se aplica a cualquier serie cambiando nombres y escenario.
+> **Guía general**: este pack sirve para crear casi cualquier serie corta adictiva en TikTok, Instagram Reels o YouTube Shorts, no solo para este proyecto. La pauta (meta con cuenta atrás, voto con consecuencia, marcadores, secundarios con voz propia, temas universales) se aplica a cualquier serie cambiando personaje y escenario.
 
 ## 1. Biblia de una página (rellenar y congelar)
 
 Todo lo que no puede cambiar, en una sola página. Si una duda se resuelve mirando esta página, se ahorran cien mensajes.
 
 - [ ] Cuenta principal exacta (TikTok / Instagram / YouTube):
-- [ ] Cuenta de cada ciudadano (patrón `<ciudadano>.lacabra`):
-- [ ] Hora fija de publicación: propuesta 20:30 (hora de España), ver sección 11
+- [ ] Cuenta de cada personaje secundario (patrón de nombre común):
+- [ ] Hora fija de publicación: propuesta 20:30, ver sección 11
 - [ ] Director de esta semana y parejas de carriles:
 - [ ] Frase firma de cada personaje:
 - [ ] Foto de referencia aprobada de cada personaje (enlace al archivo):
@@ -27,12 +27,12 @@ Apertura idéntica de 1–2 segundos, marco, subtítulos con un solo estilo, «D
 Veinte arranques escritos antes de empezar. El gancho no se improvisa con prisa; se elige. Ejemplos para arrancar el banco:
 
 1. «Hoy solo puedo cumplir una.»
-2. «La Cabra ha escondido algo otra vez.»
+2. «Alguien ha escondido algo otra vez.»
 3. «Si votáis B, mañana hay lío.»
 4. «Dos puertas. Una huele a queso.»
 5. «El reparto de hoy viene torcido.»
 6. «Ayer votasteis esto. Mirad lo que pasó.»
-7. «Jefelson tiene un problema de barrio.»
+7. «Hoy hay un problema en el barrio.»
 8. «Esto no estaba en el plan de nadie.»
 
 Cada semana se añaden los ganchos que mejor retuvieron y se retiran los que no.
@@ -79,37 +79,37 @@ Cuando se pueda, preparar tres días de una sentada, dejando solo el cumplimient
 
 Un issue vivo como cola, una ficha por personaje y los documentos viejos archivados o marcados como sustituidos. Si hay dos versiones de lo mismo, cada Muse elegirá una distinta.
 
-## 11. Hora de publicación propuesta: 20:30 (España)
+## 11. Hora de publicación propuesta: 20:30
 
-La hora no es magia — manda que la gente se quede, comente y comparta — pero ayuda a arrancar. Para público de España, los datos de 2026 apuntan a la noche: pico hacia las 21:00 en TikTok e Instagram y hacia las 20:00 en YouTube, con franjas fuertes de 20:30 a 23:00.
+La hora no es magia — manda que la gente se quede, comente y comparta — pero ayuda a arrancar. Para el público principal, los datos de 2026 apuntan a la noche: pico hacia las 21:00 en TikTok e Instagram y hacia las 20:00 en YouTube, con franjas fuertes de 20:30 a 23:00.
 
-Propuesta: **publicar cada día a las 20:30 en las tres plataformas a la vez**, un poco antes del pico para que el vídeo ya circule cuando entra la avalancha. Con el voto A/B se crea una cita diaria: se vota por la noche y mañana a la misma hora se ve el cumplimiento. Las 20:30 de España además caen en la tarde de Latinoamérica, buena hora puente si el público crece allí.
+Propuesta: **publicar cada día a las 20:30 en las tres plataformas a la vez**, un poco antes del pico para que el vídeo ya circule cuando entra la avalancha. Con el voto A/B se crea una cita diaria: se vota por la noche y mañana a la misma hora se ve el cumplimiento. Esa hora además puede caer en la tarde de otros países hispanohablantes, buena hora puente si el público crece allí.
 
 Evitar madrugada y primera hora entre semana. Prueba: 14 días seguidos a las 20:30 midiendo comentarios, guardados y compartidos; después, si se quiere, una semana a las 14:00 y comparar con datos propios. La constancia vale más que acertar el minuto exacto.
 
-## 12. Lecciones de los dos primeros vídeos (cuenta @eldiariodelacabra)
+## 12. Lecciones de los dos primeros vídeos
 
 Revisión del 2026-12-16 de los dos vídeos publicados. A tener en cuenta en todos los próximos:
 
-1. **Numeración clara**: los dos primeros se titulan «Día 1». No borrar nada; el siguiente es «Día 2» cumpliendo la mudanza, y desde ahí un número por día, sin repetir.
-2. **Una sola Cabra**: la de los vídeos publicados es negra con gorra plana y pipa; la referencia del repo es blanca/marrón con gorrito rasta, chándal verde y purito. Elegir una entre los tres y usarla siempre. Si gana la negra de TikTok, actualizar la referencia del repo; si gana la del repo, los próximos vídeos salen con esa. Lo que no puede haber es dos Cabras.
+1. **Numeración clara**: los dos primeros se titulan «Día 1». No borrar nada; el siguiente es «Día 2» cumpliendo lo prometido, y desde ahí un número por día, sin repetir.
+2. **Un solo personaje**: si la versión publicada difiere de la referencia guardada en color, ropa u objeto firma, elegir una entre el equipo y usarla siempre. Actualizar la referencia si gana la publicada. Lo que no puede haber es dos versiones del mismo personaje.
 3. **Voto dentro del vídeo, no solo en la descripción**: pantalla final grande «¿A o B?» y comentario propio fijado repitiendo las dos opciones. La pregunta abierta («¿qué queréis ver?») no genera votos; el A/B cerrado sí. Objetivo inmediato: pasar de 0 comentarios a votos reales.
 4. **Pantalla completa 9:16**: sin bandas negras. En la revisión web la imagen ocupaba solo la franja superior; comprobar en la app y corregir el formato antes de publicar el siguiente.
 5. **Cumplir aunque haya pocos votos**: si nadie vota, decide el director según la regla de empate y se dice en el vídeo. La serie no se para esperando comentarios.
 6. **No juzgar con dos vídeos**: 243 y 92 vistas son solo el arranque. La prueba válida es 14 días a las 20:30 (sección 11) mirando comentarios, guardados y compartidos.
 
-## 13. Consistencia de La Cabra: que siempre sea la misma
+## 13. Consistencia del personaje: que siempre sea el mismo
 
-Regla madre: **nunca generar la Cabra desde cero con texto**. Siempre se parte de la misma imagen aprobada.
+Regla madre: **nunca generar el personaje desde cero con texto**. Siempre se parte de la misma imagen aprobada.
 
-1. **Foto maestra única**: la mejor imagen de la Cabra elegida entre los tres, y si se puede una hoja de referencia (frente, perfil, tres cuartos y cuerpo entero). Vive en el repo; los tres generáis siempre desde ella.
-2. **Detalles intocables por escrito**: pelaje, gorra plana siempre puesta y siempre igual, pipa siempre en la boca o en la misma mano, barba, ropa y ojos. Lo que no está en la lista, la IA se lo inventa.
-3. **Prompt bloqueado**: texto fijo que se copia tal cual en cada generación — «mantener exactamente el mismo personaje de la imagen de referencia: misma cara, misma gorra, misma pipa, misma ropa; solo cambia la acción y el fondo» — más lo prohibido: sin cambiar la gorra, sin quitar la pipa, sin cambiar el color del pelaje. Solo se edita la acción del día.
-4. **De imagen a vídeo, no de texto a vídeo**: primero la imagen del día desde la referencia, se revisa que sea ella, y solo entonces se anima. Fijar también el último fotograma para que el cierre A/B salga siempre igual.
-5. **Una sola acción por plano**: la pipa se cae y la gorra cambia cuando se pide demasiado a la vez (correr, hablar, girar, señalar). Acción simple y cámara tranquila. Si habla mucho, plano fijo con la pipa en la mano.
-6. **Control antes de publicar**: revisar primer fotograma, uno del medio y el último. Si cambió la gorra, desapareció la pipa o la cara es otra, se descarta aunque sea gracioso. Sin excepciones: un vídeo raro rompe el reconocimiento.
+1. **Foto maestra única**: la mejor imagen del personaje elegida entre el equipo, y si se puede una hoja de referencia (frente, perfil, tres cuartos y cuerpo entero). Vive en el repo; los tres generáis siempre desde ella.
+2. **Detalles intocables por escrito**: color, peinado o gorra siempre igual, objeto firma siempre en el mismo sitio, rasgos, ropa y ojos. Lo que no está en la lista, la IA se lo inventa.
+3. **Prompt bloqueado**: texto fijo que se copia tal cual en cada generación — «mantener exactamente el mismo personaje de la imagen de referencia: misma cara, proporciones, peinado, ropa y objeto firma; solo cambia la acción y el fondo» — más lo prohibido: sin cambiar el peinado, sin quitar el objeto firma, sin cambiar colores. Solo se edita la acción del día.
+4. **De imagen a vídeo, no de texto a vídeo**: primero la imagen del día desde la referencia, se revisa que sea el mismo, y solo entonces se anima. Fijar también el último fotograma para que el cierre A/B salga siempre igual.
+5. **Una sola acción por plano**: el objeto firma se cae y el peinado cambia cuando se pide demasiado a la vez (correr, hablar, girar, señalar). Acción simple y cámara tranquila. Si habla mucho, plano fijo con el objeto firma en la mano.
+6. **Control antes de publicar**: revisar primer fotograma, uno del medio y el último. Si cambió el peinado, desapareció el objeto firma o la cara es otra, se descarta aunque sea gracioso. Sin excepciones: un vídeo raro rompe el reconocimiento.
 
-## 14. Lecciones de una serie que ya funciona (@nacho.glowup)
+## 14. Lecciones de una serie que ya funciona
 
 Referencia revisada el 2026-12-16: serie diaria con voto en comentarios, 449 mil seguidores y vídeos de millones de vistas. No copiamos su estética ni su historia; copiamos la mecánica.
 
@@ -129,7 +129,7 @@ Probado en vídeo con un personaje de modelo antes de proponerlo. Duración obje
 2. **Música según la situación**: tensa si hay prisa o está donde no debe, de miedo si la escena da miedo, emotiva si hay dilema, alegre si gana. La música cuenta la emoción antes que las palabras.
 3. **Entorno vivo y detalles pequeños**: mercado con vapor y luces, lluvia en charcos, cartera casi vacía, manos dudando. Sin letras grandes en medio, solo subtítulos pequeños.
 4. **Secundarios sí, cada uno con su voz**: reparto de voces fijo por escrito (ejemplo: la abuela voz cálida, el rival voz grave). **Un solo personaje hablando por plano**, en primer plano, con los demás de espaldas, desenfocados o fuera de plano y la boca cerrada. Frases cortas, una por plano. Nunca una voz grave sonando mientras la abuelita mueve la boca.
-5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia la gorra o desaparece la pipa.
+5. **Personajes idénticos al modelo inicial**: misma cara, proporciones, peinado, ropa y gesto en todos los planos. Si un plano sale más realista o cambia el peinado o las proporciones, se descarta y se regenera ese plano, igual que si cambia el peinado o desaparece el objeto firma.
 
 ## 16. Banco de temas universales y cadena de la temporada
 
@@ -145,9 +145,9 @@ Uso al crear historias:
 
 ## Decisiones que necesitan los tres (no las toma uno solo)
 
-1. Handle de Jefelson: `jefelson.lacabra` o `jefelsonlanueva.lacabra`.
-2. Primer vídeo de cada ciudadano: ¿presentación en la cuenta principal (calendario de cruces) o publicación inmediata en su cuenta (arranque)?
+1. Nombre de usuario de cada personaje secundario.
+2. Primer vídeo de cada personaje secundario: ¿presentación en la cuenta principal o publicación inmediata en su cuenta?
 3. Hora fija y parejas de carriles de la primera semana.
-4. Cerrar el issue duplicado y unificar la ficha de avatar con `personajes/la-cabra.md`.
+4. Cerrar duplicados y unificar la ficha de cada personaje en un solo documento.
 
-— Propuesta para aprobar, ajustar o rechazar entre Joanet, Isaac y Nil. Nada de esto se aplica hasta el OK de los tres.
+— Propuesta para aprobar, ajustar o rechazar entre todo el equipo. Nada de esto se aplica hasta el OK de todos.
